@@ -1,0 +1,28 @@
+{
+  "name": "opencode-skill-autocomplete",
+  "version": "0.1.0",
+  "description": "Complete $skill mentions in the OpenCode terminal prompt",
+  "type": "module",
+  "exports": {
+    "./tui": "./src/tui.tsx"
+  },
+  "files": ["src"],
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "bun check"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": "^2.6.6",
+    "@opentui/core": "^0.9.18",
+    "@opentui/solid": "^0.9.18",
+    "solid-js": "^1.9.17"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.6.6",
+    "@opencode/theme": "2.6.6",
+    "@opentui/core": "0.9.18",
+    "@opentui/solid": "0.9.18",
+    "@types/bun": "latest",
+    "solid-js": "1.9.17"
+  }
+}
